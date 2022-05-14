@@ -52,8 +52,10 @@ The dropdown menu will show all *physical token* IDs recognized by the webserver
 
 <table>
  <tr>
-    <td style="border: 0; width:20% !important;"><img src="images/control-buttons.png"></td>
-    <td style="border: 0;">
+   <td style="border: 0;">
+      <img style="width: 200px !important;" src="images/control-buttons.png">
+   </td>
+   <td style="border: 0;">
       On the control button on the left side of the main canvas, there is a new menu button for PlaneShift. <br>
       Selecting this button will show two new buttons: <br>
       - The <b>enable button</b>, which is used to enable tracking. <br>
@@ -62,6 +64,6 @@ The dropdown menu will show all *physical token* IDs recognized by the webserver
       The <b>enable button</b> acts as both a button to enable tracking and also as an indicator of whether the module can connect to the server. <br>
       If the button is <b style="color: green;">green</b>, then the module was able to find the server. If it's <b style="color: red;">red</b>, it wasn't. <br>
       Another thing to take into account is that everytime the canvas is reloaded, i.e. by reload the application or by switching scenes, the tracking will be disabled. This is to give the players the chance to reposition their physical tokens from scene to scene without the tracking possibly ruining areas hidden by fog by automatically moving their digital tokens to where their physical tokens were left from the previous scene.
-    </td>
+   </td>
  </tr>
 </table>
