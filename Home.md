@@ -50,7 +50,7 @@ The dropdown menu will show all *physical token* IDs recognized by the webserver
 
 ### 4. Enable token tracking
 
-<img align="left" src="images/control-buttons.png">
+<img align="left" style="right-margin: 5px;" src="images/control-buttons.png">
 
 On the control button on the left side of the main canvas, there is a new menu button for PlaneShift.
 Selecting this button will show two new buttons:
