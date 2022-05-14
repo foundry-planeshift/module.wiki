@@ -50,12 +50,12 @@ The dropdown menu will show all *physical token* IDs recognized by the webserver
 
 ### 4. Enable token tracking
 
-<img align="left" style="right-margin: 5px;" src="images/control-buttons.png">
+<img align="right" width=100 src="images/control-buttons.png">
 
 On the control button on the left side of the main canvas, there is a new menu button for PlaneShift.
 Selecting this button will show two new buttons:
-- The **enable toggle**, which is used to enable tracking.
-- The **video settings button**, which will open the video settings dialog discussed above.
+* The **enable toggle**, which is used to enable tracking.
+* The **video settings button**, which will open the video settings dialog discussed above.
 
 
 The **enable toggle** acts as both a toggle to enable tracking and also as an indicator of whether the module can connect to the server.
