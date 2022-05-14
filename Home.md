@@ -52,7 +52,7 @@ The dropdown menu will show all *physical token* IDs recognized by the webserver
 
 <table>
  <tr>
-    <td style="border: 0; width:20%;"><img src="images/control-buttons.png"></td>
+    <td style="border: 0; width:20% !important;"><img src="images/control-buttons.png"></td>
     <td style="border: 0;">
       On the control button on the left side of the main canvas, there is a new menu button for PlaneShift. <br>
       Selecting this button will show two new buttons: <br>
